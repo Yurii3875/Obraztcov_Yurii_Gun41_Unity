@@ -13,3 +13,4 @@ MemoryCaptures/
 *.booproj
 *.svd
 *.pdb
+.DS_Store
